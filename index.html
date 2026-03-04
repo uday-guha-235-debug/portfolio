@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uday Guha | Mechanical Engineer & AI/ML Developer</title>
+  <meta name="description" content="Portfolio of Uday Guha — B.Tech Mechanical Engineering, IEM Kolkata. AI/ML Developer, problem solver, innovator." />
+
+  <!-- Google Fonts: Orbitron (display) + Outfit (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ░░░ SPACE CANVAS (animated background) ░░░ -->
+  <canvas id="spaceCanvas"></canvas>
+
+  <!-- ░░░ CUSTOM CURSOR ░░░ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ░░░ LOADER ░░░ -->
+  <div class="loader" id="loader">
+    <div class="loader-ship">🚀</div>
+    <div class="loader-text">Initializing...</div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+  </div>
+
+  <!-- ░░░ NAVBAR ░░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">UG<span class="brand-dot">.</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about"      class="nav-item">About</a></li>
+        <li><a href="#skills"     class="nav-item">Skills</a></li>
+        <li><a href="#projects"   class="nav-item">Projects</a></li>
+        <li><a href="#leadership" class="nav-item">Leadership</a></li>
+        <li><a href="#contact"    class="nav-item">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="burger" id="burger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+       SECTION 1 — HERO
+  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="home" class="hero">
+    <div class="hero-body">
+      <p class="hero-pre">Hello, universe. I'm</p>
+      <h1 class="hero-name">
+        <span class="char-wrap" style="--i:0">U</span><span class="char-wrap" style="--i:1">d</span><span class="char-wrap" style="--i:2">a</span><span class="char-wrap" style="--i:3">y</span>
+        <span class="char-space"> </span>
+        <span class="char-wrap" style="--i:5">G</span><span class="char-wrap" style="--i:6">u</span><span class="char-wrap" style="--i:7">h</span><span class="char-wrap" style="--i:8">a</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span id="typeTarget"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-sub">
+        B.Tech Mechanical Engineering &nbsp;·&nbsp; IEM Kolkata &nbsp;·&nbsp; CGPA 8.90
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-glow">View Projects</a>
+        <a href="#contact"  class="btn btn-ghost">Contact Me</a>
+      </div>
+      <div class="scroll-down">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+    </div>
+
+    <!-- Floating orbit rings decoration -->
+    <div class="orbit-wrap" aria-hidden="true">
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
+      <div class="orbit orbit-3"></div>
+      <div class="planet"></div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+       SECTION 2 — ABOUT
+  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="sec-label reveal">About Me</div>
+      <h2 class="sec-title reveal">The Engineer Behind the Code</h2>
+
+      <div class="about-grid">
+        <div class="about-avatar-col reveal">
+          <div class="avatar-card">
+            <div class="avatar-ring r1"></div>
+            <div class="avatar-ring r2"></div>
+            <div class="avatar-initials">UG</div>
+            <div class="avatar-badge">🚀</div>
+          </div>
+          <div class="about-stats-row">
+            <div class="astat reveal delay-1">
+              <span class="astat-n" data-target="8.90">0</span>
+              <span class="astat-l">CGPA</span>
+            </div>
+            <div class="astat reveal delay-2">
+              <span class="astat-n" data-target="6">0</span><span class="astat-plus">+</span>
+              <span class="astat-l">Projects</span>
+            </div>
+            <div class="astat reveal delay-3">
+              <span class="astat-n" data-target="4">0</span><span class="astat-plus">+</span>
+              <span class="astat-l">Roles</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <p class="about-p reveal delay-1">
+            I'm a <strong>Mechanical Engineering student</strong> at the <strong>Institute of Engineering & Management, Kolkata</strong>, graduating 2027 — but my curiosity never stayed inside a single discipline.
+          </p>
+          <p class="about-p reveal delay-2">
+            I design <strong>fluid systems</strong> and simulate combustion in ANSYS by day, and build <strong>machine learning models</strong> and Python automation tools by night. I believe the most powerful engineers are the ones who can move between the physical and the digital world effortlessly.
+          </p>
+          <p class="about-p reveal delay-3">
+            My goal: work at the intersection of <strong>mechanical innovation and artificial intelligence</strong> — building systems that are not just smart, but engineered to last.
+          </p>
+          <div class="about-pills reveal delay-4">
+            <span class="pill">Core Mechanical</span>
+            <span class="pill">AI / ML</span>
+            <span class="pill">Python Automation</span>
+            <span class="pill">CFD Simulation</span>
+            <span class="pill">Product Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+       SECTION 3 — SKILLS
+  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="sec-label reveal">What I Know</div>
+      <h2 class="sec-title reveal">Skills & Arsenal</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-block reveal">
+          <div class="skill-block-icon">⚙️</div>
+          <h3 class="skill-block-title">Mechanical</h3>
+          <ul class="skill-list">
+            <li class="skill-item"><span class="skill-name">SolidWorks</span><div class="skill-bar"><div class="skill-fill" data-w="90"></div></div></li>
+            <li class="skill-item"><span class="skill-name">AutoCAD</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+            <li class="skill-item"><span class="skill-name">ANSYS / CFD</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></li>
+            <li class="skill-item"><span class="skill-name">Fluid Mechanics</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></li>
+            <li class="skill-item"><span class="skill-name">Thermal Engineering</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal delay-1">
+          <div class="skill-block-icon">💻</div>
+          <h3 class="skill-block-title">Programming & AI</h3>
+          <ul class="skill-list">
+            <li class="skill-item"><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" data-w="92"></div></div></li>
+            <li class="skill-item"><span class="skill-name">Machine Learning</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></li>
+            <li class="skill-item"><span class="skill-name">Neural Networks</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></li>
+            <li class="skill-item"><span class="skill-name">SQL</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></li>
+            <li class="skill-item"><span class="skill-name">Java / C++</span><div class="skill-bar"><div class="skill-fill" data-w="72"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal delay-2">
+          <div class="skill-block-icon">🛠️</div>
+          <h3 class="skill-block-title">Tools & Platforms</h3>
+          <ul class="skill-list">
+            <li class="skill-item"><span class="skill-name">FastAPI</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></li>
+            <li class="skill-item"><span class="skill-name">GitHub</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+            <li class="skill-item"><span class="skill-name">API Integration</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></li>
+            <li class="skill-item"><span class="skill-name">Excel Dashboards</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+       SECTION 4 — PROJECTS
+  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="sec-label reveal">What I've Built</div>
+      <h2 class="sec-title reveal">Featured Projects</h2>
+
+      <div class="projects-grid">
+
+        <div class="pcard reveal" data-tilt>
+          <div class="pcard-glow"></div>
+          <div class="pcard-top">
+            <span class="pcard-badge mech">Mechanical</span>
+            <span class="pcard-num">01</span>
+          </div>
+          <h3 class="pcard-title">Hydraulic Weighing Machine</h3>
+          <p class="pcard-desc">Leveraged Pascal's law to engineer a precision hydraulic weighing system. Designed full 3D model in SolidWorks with structural analysis and load calculations.</p>
+          <div class="pcard-tags">
+            <span>SolidWorks</span><span>AutoCAD</span><span>Hydraulics</span>
+          </div>
+        </div>
+
+        <div class="pcard reveal delay-1" data-tilt>
+          <div class="pcard-glow"></div>
+          <div class="pcard-top">
+            <span class="pcard-badge cfd">CFD / Simulation</span>
+            <span class="pcard-num">02</span>
+          </div>
+          <h3 class="pcard-title">Hydrogen Combustion CFD</h3>
+          <p class="pcard-desc">Simulated H₂ combustion in an engine cylinder using ANSYS. Analyzed flame propagation, pressure fields and thermal gradients for clean-fuel viability.</p>
+          <div class="pcard-tags">
+            <span>ANSYS</span><span>CFD</span><span>Thermal Analysis</span>
+          </div>
+        </div>
+
+        <div class="pcard reveal delay-2" data-tilt>
+          <div class="pcard-glow"></div>
+          <div class="pcard-top">
+            <span class="pcard-badge ai">AI / ML</span>
+            <span class="pcard-num">03</span>
+          </div>
+          <h3 class="pcard-title">Student Interaction Prediction</h3>
+          <p class="pcard-desc">Built an ML model to predict student engagement from behavioral data, enabling educators to proactively identify at-risk students with high accuracy.</p>
+          <div class="pcard-tags">
+            <span>Python</span><span>Scikit-learn</span><span>Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="pcard reveal" data-tilt>
+          <div class="pcard-glow"></div>
+          <div class="pcard-top">
+            <span class="pcard-badge ai">AI / ML</span>
+            <span class="pcard-num">04</span>
+          </div>
+          <h3 class="pcard-title">Agriculture Prediction Model</h3>
+          <p class="pcard-desc">Developed a crop yield & soil health predictor using regression and classification algorithms — empowering data-driven farming decisions.</p>
+          <div class="pcard-tags">
+            <span>Python</span><span>Neural Networks</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="pcard reveal delay-1" data-tilt>
+          <div class="pcard-glow"></div>
+          <div class="pcard-top">
+            <span class="pcard-badge auto">Automation</span>
+            <span class="pcard-num">05</span>
+          </div>
+          <h3 class="pcard-title">Automated Blackboard Cleaner</h3>
+          <p class="pcard-desc">Engineered a motor-driven automated cleaning mechanism with sensor integration to eliminate manual blackboard cleaning in classrooms.</p>
+          <div class="pcard-tags">
+            <span>Automation</span><span>Sensors</span><span>Mechanical Design</span>
+          </div>
+        </div>
+
+        <div class="pcard reveal delay-2" data-tilt>
+          <div class="pcard-glow"></div>
+          <div class="pcard-top">
+            <span class="pcard-badge python">Python / AI</span>
+            <span class="pcard-num">06</span>
+          </div>
+          <h3 class="pcard-title">AI Desktop Assistant</h3>
+          <p class="pcard-desc">Created a Python AI assistant that executes commands, answers queries, automates tasks and integrates real-time external APIs — a personal productivity powerhouse.</p>
+          <div class="pcard-tags">
+            <span>Python</span><span>FastAPI</span><span>API Integration</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+       SECTION 5 — LEADERSHIP
+  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="leadership" class="section section-dark">
+    <div class="container">
+      <div class="sec-label reveal">Beyond the Classroom</div>
+      <h2 class="sec-title reveal">Leadership & Activities</h2>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-dot">🏎️</div>
+          <div class="tl-line"></div>
+          <div class="tl-card">
+            <h3>SAE Student Membership Chair</h3>
+            <p>Led membership drives and organised technical workshops for SAE International, building a network of future automotive engineers.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal delay-1">
+          <div class="tl-dot">🚗</div>
+          <div class="tl-line"></div>
+          <div class="tl-card">
+            <h3>SUPRA Core Team Member</h3>
+            <p>Contributed to chassis design and vehicle dynamics in the national-level SUPRA Formula-style student racing competition.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal delay-2">
+          <div class="tl-dot">🚲</div>
+          <div class="tl-line"></div>
+          <div class="tl-card">
+            <h3>Efficycle Team Member</h3>
+            <p>Built a hybrid human-electric vehicle focused on sustainable mobility and lightweight mechanical design for the Efficycle competition.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal delay-3">
+          <div class="tl-dot">💡</div>
+          <div class="tl-line"></div>
+          <div class="tl-card">
+            <h3>Smart India Hackathon Participant</h3>
+            <p>Developed technology-driven solutions to real government and industry problems in India's largest national innovation challenge.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+       SECTION 6 — CONTACT
+  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="sec-label reveal">Let's Connect</div>
+      <h2 class="sec-title reveal">Get In Touch</h2>
+
+      <div class="contact-wrap reveal">
+        <p class="contact-intro">
+          Open to opportunities in <strong>Core Mechanical</strong>, <strong>AI/ML development</strong>, and <strong>product innovation</strong>.
+          Let's build something extraordinary together.
+        </p>
+
+        <div class="contact-cards">
+          <a href="mailto:udayguha@email.com" class="ccard reveal">
+            <span class="ccard-icon">✉️</span>
+            <div>
+              <div class="ccard-label">Email</div>
+              <div class="ccard-val">udayguha@email.com</div>
+            </div>
+            <span class="ccard-arrow">→</span>
+          </a>
+          <a href="https://linkedin.com/in/udayguha" target="_blank" class="ccard reveal delay-1">
+            <span class="ccard-icon">🔗</span>
+            <div>
+              <div class="ccard-label">LinkedIn</div>
+              <div class="ccard-val">linkedin.com/in/udayguha</div>
+            </div>
+            <span class="ccard-arrow">→</span>
+          </a>
+          <a href="https://github.com/udayguha" target="_blank" class="ccard reveal delay-2">
+            <span class="ccard-icon">💾</span>
+            <div>
+              <div class="ccard-label">GitHub</div>
+              <div class="ccard-val">github.com/udayguha</div>
+            </div>
+            <span class="ccard-arrow">→</span>
+          </a>
+        </div>
+
+        <a href="mailto:udayguha@email.com" class="btn btn-glow big-cta reveal delay-3">
+          Start a Conversation 🚀
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-brand">UG<span class="brand-dot">.</span></span>
+        <p class="footer-copy">Uday Guha · IEM Kolkata · B.Tech Mechanical Engineering · 2027</p>
+        <p class="footer-made">Crafted with pure HTML · CSS · JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
